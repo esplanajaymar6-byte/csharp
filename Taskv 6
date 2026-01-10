@@ -1,0 +1,49 @@
+using System;
+
+class Student
+{
+    // Properties
+    public string Name;
+    public int Age;
+    public double Grade;
+
+    // Method to show student details
+    public void DisplayInfo()
+    {
+        Console.WriteLine("Name of student: " + Name);
+        Console.WriteLine("Student's age: " + Age);
+        Console.WriteLine("Score: " + Grade);
+    }
+
+    // Method to check if student passed
+    public bool IsPassed()
+    {
+        if (Grade >= 75)
+            return true;
+        else
+            return false;
+    }
+}
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // Create a new student
+        Student student1 = new Student();
+
+        // Assign some values
+        student1.Name = "Lara";
+        student1.Age = 19;
+        student1.Grade = 78.5;
+
+        // Show information
+        student1.DisplayInfo();
+
+        // Show pass/fail message
+        if (student1.IsPassed())
+            Console.WriteLine("Result: You passed the course!");
+        else
+            Console.WriteLine("Result: You did not pass the course.");
+    }
+}
